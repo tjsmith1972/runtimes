@@ -1,0 +1,16 @@
+How to Use PyInstaller
+PyInstaller is the most common and straightforward tool for this task. Here's a quick guide:
+
+Install PyInstaller: If you don't have it already, install it using pip.
+
+Bash
+
+pip install pyinstaller
+Run PyInstaller on your script: Navigate to the directory containing your Python file (your_script.py) in the command prompt and run the following command. The --onefile flag is crucial as it tells PyInstaller to create a single executable file.
+
+Bash
+
+pyinstaller --onefile GetRuntimes.py
+
+
+That will make a single Exe you can use in the dist folder.
